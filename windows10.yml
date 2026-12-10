@@ -8,10 +8,10 @@ services:
     image: dockurr/windows
     container_name: windows
     environment:
-      VERSION:  "10"
+      VERSION:  "11"
       USERNAME: ${WINDOWS_USERNAME}
       PASSWORD: ${WINDOWS_PASSWORD}
-      RAM_SIZE: "10G"
+      RAM_SIZE: "14G"
       CPU_CORES: "4"
     cap_add:
       - NET_ADMIN
